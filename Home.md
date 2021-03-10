@@ -1,3 +1,3 @@
 Welcome to the permanent-seeder wiki!
 
-- Roadmap
+- [Roadmap](https://github.com/geut/permanent-seeder/wiki/Roadmap)
