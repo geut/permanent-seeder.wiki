@@ -6,7 +6,7 @@ Chronologically ordered items when possible. Most of the items looks to express 
 
 ## Roadmap List: 
 
-- Offer a bridge between regular web (http://) and hyper (hyper://).
+- Offer a bridge between regular web (`http://`) and hyper (`hyper://`) protocols.
   - ie: easy download via http of something added via hyper. Shareable Permanent Seeder download links.
 - Offer a general use client app that can enable users to easily interact with their Permanent Seeder instances.
   - Explore the possibilities of working together with other seeders in the space, looking to standardize some common operations in favour of interoperability. 
